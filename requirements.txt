@@ -1,0 +1,12 @@
+
+langgraph
+langchain
+langchain-groq
+langchain-openai
+python-dotenv
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+psycopg[binary]
+PyJWT[crypto]

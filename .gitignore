@@ -1,12 +1,12 @@
-.env
-.env.*
-!.env.example
-
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 *.log
 
-.venv/
-venv/
+.env
+.env.*
+!.env.example
+
 .pytest_cache/
 .coverage

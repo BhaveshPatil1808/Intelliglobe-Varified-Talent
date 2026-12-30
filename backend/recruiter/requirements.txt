@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+sqlalchemy
+psycopg[binary]
+langgraph
+langchain-core
+langchain-groq
+langchain-openai
+pydantic[email]
+PyJWT
+pwdlib[argon2]
+email-validator
